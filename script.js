@@ -1,6 +1,12 @@
 
 let cart = [];
 
+const savedCart = localStorage.getItem("cart"); 
+
+if (savedCart) {
+    cart = JSON.parse(savedCart); 
+}
+
 
 const filterSelect = document.querySelector('#filter');
 const products = document.querySelectorAll('.product');
@@ -76,6 +82,8 @@ const renderCart = () => {
     
     
     totalSpan.textContent = `Итого: ${calculateTotal()} руб.`;
+
+    localStorage.setItem("cart", JSON.stringify(cart));
 };
 
 
@@ -89,3 +97,5 @@ checkoutBtn.addEventListener('click', () => {
         renderCart();        
     }
 });
+
+renderCart();
