@@ -1,0 +1,49 @@
+
+body {
+    background: rgb(240, 240, 255);
+}
+
+
+.menu {
+    list-style-type: none;
+}
+
+
+.menu li a {
+    color: rgb(0, 100, 150);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+.section-title {
+    color: black;
+    font-size: 18px;
+    font-weight: 400;
+    background: rgb(220, 230, 240);
+}
+
+
+.short-desc {
+    color: rgb(80, 80, 180);
+    font-size: 14px;
+    font-style: italic;
+    line-height: 16px;
+}
+
+
+.detailed-desc {
+    color: rgb(0, 120, 0);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+}
+
+
+.features-list {
+    color: rgb(100, 50, 50);
+    background: rgb(255, 240, 245);
+    font-size: 15px;
+    list-style-image: url('images/marker.png'); 
+}
